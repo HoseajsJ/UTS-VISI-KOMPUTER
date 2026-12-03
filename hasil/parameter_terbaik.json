@@ -1,0 +1,12 @@
+{
+ "blur": 5,
+ "h_min": 5,
+ "h_max": 27,
+ "s_min": 130,
+ "v_min": 50,
+ "kernel": 9,
+ "area_min": 1500,
+ "sirkular_min": 0.55,
+ "watershed": true,
+ "rasio_jarak": 0.6
+}
